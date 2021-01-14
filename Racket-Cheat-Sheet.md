@@ -11,6 +11,7 @@
 **If:** 
 ```
 (if test-expr then-expr else-expr)
+(when test-expr then-expr)
 ```  
 
 **and & or:** 
