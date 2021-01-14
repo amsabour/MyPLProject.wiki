@@ -89,7 +89,15 @@
 
 **Do loops:**
 ```
-
+(do 
+  ((var1 init1 update1)
+   (var2 init2 update2)
+   ....)
+  
+  (termination-cond return-val)
+  
+  loop-body
+)
 ```
 
 
